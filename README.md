@@ -1,4 +1,4 @@
-# Hi, I'm Syed Ali Ahmed 👋
+# Hi, I'm Syed Ali Ahmed 
 
 **Junior AI Integration Developer** · Final-year BS Computer Science student at CECOS University, Peshawar, Pakistan
 
