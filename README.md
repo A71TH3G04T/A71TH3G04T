@@ -23,6 +23,7 @@ I build AI applications in Python with the Google Gemini API: RAG chatbots, AI a
 | [OBJECT-ORIENTED-AI-ENGINEERING](https://github.com/A71TH3G04T/OBJECT-ORIENTED-AI-ENGINEERING) | A chatbot that remembers past sessions, built around one `ChatSession` class | Python (OOP), Gemini |
 | [doc-qa-bot](https://github.com/A71TH3G04T/doc-qa-bot) | Answers only from the document you give it, and refuses everything else | Python, Gemini |
 | [apple-specs-rag](https://github.com/A71TH3G04T/apple-specs-rag) | RAG over Apple spec pages, with product tags on every chunk (work in progress) | Python, Gemini, ChromaDB |
+| [Gemini-chatbot-with-complete-history-remembered](https://github.com/A71TH3G04T/Gemini-chatbot-with-complete-history-remembered) | Saves every chat to a JSON file and loads it back on the next run, so the bot remembers you | Python, Gemini |
 | [System-Prompts-Chatbot](https://github.com/A71TH3G04T/System-Prompts-Chatbot) | How a system instruction changes the way a model talks | Python, Gemini |
 | [GEMINI-CHATBOT](https://github.com/A71TH3G04T/GEMINI-CHATBOT) | My first chatbot with the Gemini API | Python, Gemini |
 
