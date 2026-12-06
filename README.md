@@ -28,4 +28,4 @@ I build AI applications in Python with the Google Gemini API: RAG chatbots, AI a
 | [GEMINI-CHATBOT](https://github.com/A71TH3G04T/GEMINI-CHATBOT) | My first chatbot with the Gemini API | Python, Gemini |
 
 ## Reach me
-[LinkedIn](https://www.linkedin.com/in/syed-ali-ahmed-379279212/) · syedaliahmed878@gmail.com
+[LinkedIn](https://www.linkedin.com/in/syedaliahmedai/) · syedaliahmed878@gmail.com
